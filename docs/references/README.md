@@ -16,6 +16,7 @@
 ## Figma와 FigJam
 
 - [앱 디자인 파일](https://www.figma.com/design/gqbGKV9HRBVFagWy9rXtGL) · [와이어프레임](https://www.figma.com/design/gqbGKV9HRBVFagWy9rXtGL/?node-id=187-1078) · [상세 설계](https://www.figma.com/design/gqbGKV9HRBVFagWy9rXtGL/?node-id=174-388)
+- [쿵로그 개발 설계와 화면 흐름](https://www.figma.com/design/FHAn1zMjzrhpYct3cb72li) · 명세 v0.4 기준으로 기능 19개의 화면 흐름과 조건별 처리를 정리한 개발팀용 프레임 8개
 - [FigJam 유저 플로우와 정보 구조(IA)](https://www.figma.com/board/laNvep3YBcSJfNIRQaCDgz)
 
 ## GitHub

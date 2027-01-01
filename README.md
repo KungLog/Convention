@@ -1,16 +1,18 @@
-# 쿵로그 개발 컨벤션 v1.8
+# 쿵로그 개발 컨벤션 v1.9
 
 **확정일 2026-12-30 · 승인자 개발 팀장**  
 Spring(Java)과 Flutter 팀의 개발·협업 기준이다. [변경 이력](CHANGELOG.md)에서 적용 범위와 미확정 항목을 확인한다.
 
 ## 시작하기
 
+- [ADR-011 · 검증 전 참고 판정과 최소 복원](docs/decisions/ADR-011-relative-and-restore.md)에 따라 상대 판정도 성장·리포트에 반영한다. 백업 기본값은 켜짐이며 최초 확인 전에는 업로드하지 않는다.
+
 - [ADR-010](docs/decisions/ADR-010-measurement-and-reports.md)에서 D-01·02·06·07의 12개 정책을 확정했다. 전체 D-01~07 결정은 완료했으며 측정 정확도와 보정·주변 소리 경고 수치는 검증 전이다.
 
 - [전체 기능 명세서](docs/specifications/functional-specification.md)와 [요구사항 정의서](docs/specifications/requirements.md)에서 기능과 수용 조건을 확인한다. D-03~05는 [ADR-009 백업·세션·탈퇴](docs/decisions/ADR-009-backup-session-deletion.md)에 따라 확정했다.
 
 - Flutter 개발은 [모바일 기술 스택](docs/architecture/flutter-stack.md)과 [ADR-008](docs/decisions/ADR-008-flutter-stack.md)을 따른다. 측정용 패키지는 [소음 측정 PoC 설계안](docs/poc/noise-measurement.md)에 따라 검증할 예정이다.
-- [기기 독립 키와 로그인 기기 전환](docs/decisions/ADR-007-device-storage.md)을 적용한다. MVP에서는 사용자 확인 후 서버 세션만 전환하며 기록 복원은 후속 범위다.
+- [기기 독립 키와 로그인 기기 전환](docs/decisions/ADR-007-device-storage.md)을 적용한다. 기기 변경·재설치 후 같은 계정으로 온라인 로그인하고 해당 계정의 기기 기록 DB가 비어 있을 때만 서버에 백업된 기록을 불러온다. 기존 기록 병합과 충돌 해결은 MVP 이후다.
 - [소셜 로그인과 MVP 서버 세션](docs/decisions/ADR-006-authentication.md)에서 플랫폼별 로그인 수단과 토큰 유효기간을 확인한다.
 - 서버 구현 전 [백엔드 기술 스택과 ARM64 검증 절차](docs/architecture/backend-stack.md)에서 버전과 사용 범위를 확인한다. [선정 이유와 보류한 도구](docs/decisions/ADR-005-backend-stack.md)
 - UMC 데모데이까지 [Raspberry Pi 개발·시연 서버 구성](docs/decisions/ADR-004-demo-server.md)과 [환경별 데이터 분리 기준](docs/conventions/security.md)을 적용한다. 출시 후 운영 환경은 미정이다.

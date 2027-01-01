@@ -4,7 +4,7 @@ Spring(Java)과 Flutter 팀이 함께 쓰는 기준이다. [AI 작업 절차](ai
 
 쿵로그 기능 작업 전 [서비스 정책과 결정 상태](../policies/README.md)에서 확정 조건과 관련 초안을 확인한다. 문서의 프로필·즐겨찾기는 구조 설명용 예시다.
 
-## v1.8 적용 문서
+## v1.9 적용 문서
 
 - 모든 작업은 [변경 우선순위](../../README.md), [협업과 충돌 방지](collaboration.md), [보안과 환경](security.md)을 적용한다.
 - 코드 수정 시 [복잡도와 주석](code-quality.md), [검증 및 기능 완료](testing.md), [필수 검사](ci-cd.md)를 확인한다.
