@@ -1,5 +1,7 @@
 # 기술적 의사결정 기록(ADR)
 
+[ADR-011 검증 전 참고 판정과 최소 복원](ADR-011-relative-and-restore.md)
+
 [ADR-010 참고 판정, 기록 편집, 리포트와 알림](ADR-010-measurement-and-reports.md)
 
 [ADR-009 백업 제어, 기기 잠금과 회원 탈퇴](ADR-009-backup-session-deletion.md)

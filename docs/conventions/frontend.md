@@ -90,3 +90,7 @@ lib/
 | 환경 | 명령 |
 | --- | --- |
 | Flutter | `dart format --output=none --set-exit-if-changed lib test` → `flutter analyze` → `flutter test` |
+
+## v1.9 · 결과 표시와 복원 상태
+
+[참고 판정](../policies/measurement.md)은 상대 방식과 음압 방식을 구분하고 참고 안내를 표시한다. [최소 복원](../policies/storage.md)은 같은 계정의 빈 DB에만 제공한다. 백업 없음·실패·완료를 구분하며 재시도해도 중복으로 저장하지 않는다.

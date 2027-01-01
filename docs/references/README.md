@@ -16,16 +16,18 @@
 ## Figma와 FigJam
 
 - [앱 디자인 파일](https://www.figma.com/design/gqbGKV9HRBVFagWy9rXtGL) · [와이어프레임](https://www.figma.com/design/gqbGKV9HRBVFagWy9rXtGL/?node-id=187-1078) · [상세 설계](https://www.figma.com/design/gqbGKV9HRBVFagWy9rXtGL/?node-id=174-388)
+- [쿵로그 개발 설계와 화면 흐름](https://www.figma.com/design/FHAn1zMjzrhpYct3cb72li) · 명세 v0.4 기준으로 기능 19개의 화면 흐름과 조건별 처리를 정리한 개발팀용 프레임 8개
 - [FigJam 유저 플로우와 정보 구조(IA)](https://www.figma.com/board/laNvep3YBcSJfNIRQaCDgz)
 
 ## GitHub
 
-개발 팀장이 공유한 [KungLog 조직](https://github.com/KungLog)의 앱과 서버 저장소는 다음과 같다.
+[KungLog 조직](https://github.com/KungLog)의 공개 저장소와 [팀 권한·PR 승인 기준](../conventions/git.md)을 함께 확인한다.
 
 | 담당 영역 | 저장소 |
 | --- | --- |
 | Flutter 앱 | [KungLog/Front-End](https://github.com/KungLog/Front-End) |
 | Spring 서버 | [KungLog/Back-End](https://github.com/KungLog/Back-End) |
+| 개발 컨벤션 | [KungLog/Convention](https://github.com/KungLog/Convention) |
 
 ## 기타 협업 도구와 논의 항목
 
