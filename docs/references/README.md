@@ -21,12 +21,13 @@
 
 ## GitHub
 
-개발 팀장이 공유한 [KungLog 조직](https://github.com/KungLog)의 앱과 서버 저장소는 다음과 같다.
+[KungLog 조직](https://github.com/KungLog)의 공개 저장소와 [팀 권한·PR 승인 기준](../conventions/git.md)을 함께 확인한다.
 
 | 담당 영역 | 저장소 |
 | --- | --- |
 | Flutter 앱 | [KungLog/Front-End](https://github.com/KungLog/Front-End) |
 | Spring 서버 | [KungLog/Back-End](https://github.com/KungLog/Back-End) |
+| 개발 컨벤션 | [KungLog/Convention](https://github.com/KungLog/Convention) |
 
 ## 기타 협업 도구와 논의 항목
 
