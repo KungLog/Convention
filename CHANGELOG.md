@@ -1,5 +1,9 @@
 # 개발 컨벤션 변경 이력
 
+## 미배포 · API 계약
+
+- [공통 오류](docs/conventions/api.md)에 서버 발급 요청 ID, 필드 오류 제공 조건과 FE 분기를 명시했다. 명세 작성자가 [성공 응답 C1~C3](https://github.com/KungLog/Convention/issues/2)를 확정했다. 성공 DTO 직접 반환, 일반 빈 목록의 200과 `[]`, 커서 목록의 필수 `nextCursor`와 종료 시 `null`을 적용한다.
+
 ## v1.9 · 2027-01-01 · 개발 팀장 승인
 
 - [GitHub 팀 및 브랜치 정책](docs/conventions/git.md)을 확정했다. 개발 저장소는 전원 Write 이상, 담당 파트 리뷰 필수다. `develop`은 1명, `main`은 2명 승인하며 Convention은 두 브랜치 모두 1명 승인한다.
