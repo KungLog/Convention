@@ -1,5 +1,17 @@
 # 개발 컨벤션 변경 이력
 
+## 미배포 · API 계약
+
+- [삭제 이력 보존 기준](docs/policies/storage.md)을 확정했다. 현재 백업 세대 동안 본문 없는 이력을 유지하고 이전 세대 요청 차단이 보장되거나 회원이 탈퇴하면 해당 이력을 정리한다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6)
+
+- [기록 PUT 충돌](docs/errors/README.md)을 BACKUP_VERSION_STALE(과거 버전)과 BACKUP_VERSION_CONFLICT(동일 버전의 다른 본문)로 구분했다. BACKUP_002는 일반 충돌로 유지한다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6)
+
+- [B2 보안 규칙](docs/conventions/security.md)에 이전 기기의 탈퇴 확인을 위한 상태 전용 자격 보관 예외와 만료·철회·최소 이력 정리 기준을 반영했다.
+
+- [보안 규칙](docs/conventions/security.md)에 오프라인 로그아웃 시 발급 당시 세션만 종료할 수 있는 자격의 보관 예외와 정리 조건을 명시했다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6) B1-10에 적용한다.
+
+- [공통 오류](docs/conventions/api.md)에 서버 발급 요청 ID, 필드 오류 제공 조건과 FE 분기를 명시했다. 명세 작성자가 [성공 응답 C1~C3](https://github.com/KungLog/Convention/issues/2)를 확정했다. 성공 DTO 직접 반환, 일반 빈 목록의 200과 `[]`, 커서 목록의 필수 `nextCursor`와 종료 시 `null`을 적용한다.
+
 ## v1.9 · 2027-01-01 · 개발 팀장 승인
 
 - [GitHub 팀 및 브랜치 정책](docs/conventions/git.md)을 확정했다. 개발 저장소는 전원 Write 이상, 담당 파트 리뷰 필수다. `develop`은 1명, `main`은 2명 승인하며 Convention은 두 브랜치 모두 1명 승인한다.
