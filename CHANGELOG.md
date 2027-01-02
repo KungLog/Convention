@@ -2,6 +2,8 @@
 
 ## 미배포 · API 계약
 
+- [기록 PUT 충돌](docs/errors/README.md)을 BACKUP_VERSION_STALE(과거 버전)과 BACKUP_VERSION_CONFLICT(동일 버전의 다른 본문)로 구분했다. BACKUP_002는 일반 충돌로 유지한다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6)
+
 - [B2 보안 규칙](docs/conventions/security.md)에 이전 기기의 탈퇴 확인을 위한 상태 전용 자격 보관 예외와 만료·철회·최소 이력 정리 기준을 반영했다.
 
 - [보안 규칙](docs/conventions/security.md)에 오프라인 로그아웃 시 발급 당시 세션만 종료할 수 있는 자격의 보관 예외와 정리 조건을 명시했다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6) B1-10에 적용한다.
