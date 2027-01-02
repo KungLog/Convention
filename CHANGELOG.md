@@ -2,6 +2,8 @@
 
 ## 미배포 · API 계약
 
+- [B2 보안 규칙](docs/conventions/security.md)에 이전 기기의 탈퇴 확인을 위한 상태 전용 자격 보관 예외와 만료·철회·최소 이력 정리 기준을 반영했다.
+
 - [보안 규칙](docs/conventions/security.md)에 오프라인 로그아웃 시 발급 당시 세션만 종료할 수 있는 자격의 보관 예외와 정리 조건을 명시했다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6) B1-10에 적용한다.
 
 - [공통 오류](docs/conventions/api.md)에 서버 발급 요청 ID, 필드 오류 제공 조건과 FE 분기를 명시했다. 명세 작성자가 [성공 응답 C1~C3](https://github.com/KungLog/Convention/issues/2)를 확정했다. 성공 DTO 직접 반환, 일반 빈 목록의 200과 `[]`, 커서 목록의 필수 `nextCursor`와 종료 시 `null`을 적용한다.
