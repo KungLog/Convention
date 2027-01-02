@@ -16,6 +16,25 @@
 | BACKUP_002 | 서버 409 | 일반 기록 버전 충돌. 기록 PUT은 아래 두 세부 코드를 사용 | 호환 처리 시 로컬 보존, 해당 기록 자동 전송 중단 |
 | BACKUP_VERSION_STALE | 서버 409 | 기록 PUT 요청 버전이 서버보다 낮음 | 요청 재시도 중단. 상위 버전 성공이 확인된 경우에만 낡은 작업 제거 |
 | BACKUP_VERSION_CONFLICT | 서버 409 | 기록 PUT의 동일 버전에서 정규화한 본문이 다름 | 해당 기록만 충돌 표시, 로컬 보존 및 자동 전송 중단 |
+| AUTH_CHALLENGE_EXPIRED | 서버 401 | 챌린지 만료 | 새 챌린지로 소셜 인증 재시작 |
+| AUTH_CHALLENGE_USED | 서버 401 | 이미 소비한 챌린지 | 기존 증명 재전송 없이 새 챌린지로 재시작 |
+| AUTH_REGISTRATION_TOKEN_INVALID | 서버 401 | 가입 토큰 만료·무효·재사용 | 소셜 로그인 재시작 |
+| AUTH_TRANSFER_TOKEN_INVALID | 서버 401 | 전환 토큰 만료·무효·재사용 | 소셜 로그인 재시작 |
+| AUTH_TRANSFER_CHANGED | 서버 409 | 전환 대상 세션 변경 | 로그인 분기와 전환 의사 재확인 |
+| AUTH_REFRESH_EXPIRED | 서버 401 | 리프레시 토큰 만료 | 갱신 중단, 대기열 보존 후 재인증 |
+| AUTH_REFRESH_REUSED | 서버 401 | 교체된 리프레시 토큰 재사용 | 서버는 계열 폐기, 앱은 대기열 보존 후 재인증 |
+| AUTH_SESSION_REPLACED | 서버 401 | 다른 기기로 세션 전환 | 전송 중단, 측정 결과 보호 후 DB 잠금, 동일 계정 재로그인 |
+| TERMS_VERSION_CHANGED | 서버 409 | 가입 약관 버전 변경 | 유효한 가입 토큰 유지, 최신 약관 조회 후 변경 항목만 재동의 |
+| ACCOUNT_DELETION_PENDING | 서버 403 | 탈퇴 처리 중 | 일반 요청과 갱신 중단, 상태 전용 자격으로 조회 |
+| DEVICE_STATUS_TOKEN_EXPIRED | 서버 401 | 상태 전용 자격 만료 | 잠금과 데이터 유지, 활성 계정은 재인증 |
+| DEVICE_STATUS_TOKEN_INVALID | 서버 401 | 상태 전용 자격 무효·철회 | 동일 자격 재시도 중단, 자동 삭제 없이 활성 계정 재인증 |
+| IDEMPOTENCY_KEY_CONFLICT | 서버 409 | 같은 멱등 키에 다른 요청 | 자동 반복 중단, 탈퇴 상태 또는 전체 삭제 결과와 설정 확인 |
+| BACKUP_SCOPE_CHANGED | 서버 409 | 활성화 확인 범위 변경 | 최신 범위 조회 후 재확인 |
+| BACKUP_SETTINGS_CHANGED | 서버 409 | 설정 버전 불일치 | 최신 설정 조회, 자동 덮어쓰기 금지 |
+| BACKUP_DISABLED | 서버 409 | 업로드가 허용되지 않는 설정 | 업로드 보류, 설정 재조회, 명시적 삭제 유지 |
+| BACKUP_RECORD_DELETED | 서버 409 | 현재 세대에 삭제 이력 존재 | 해당 기록 자동 전송 중단, 로컬 원본 보존 |
+| BACKUP_GENERATION_STALE | 서버 409 | 백업 세대 불일치 | 최신 설정 확인, 이전 세대 요청을 새 세대로 자동 전송하지 않음 |
+| BACKUP_RESTORE_RESTART | 서버 409 | 복원 커서 만료 또는 스냅샷·세대 변경 | 임시 수신분 폐기, 조건 확인 후 전체 자동 재시작 최대 1회 |
 | MEASURE_001 | 앱 | 마이크 권한 없음 | E-03 설정 안내 |
 | MEASURE_002 | 앱 | 초기화 실패 | E-17 재시도 |
 | MEASURE_003 | 앱 | 다른 앱 점유 확인 | E-18 점유 해제 안내 |

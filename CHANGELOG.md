@@ -2,6 +2,8 @@
 
 ## 미배포 · API 계약
 
+- [오류 코드 사전](docs/errors/README.md)에 [Back-End #6](https://github.com/KungLog/Back-End/issues/6)에서 확정한 인증·약관·탈퇴·멱등 처리·백업·복원 오류 19개의 HTTP 상태와 대응 방법을 추가했다.
+
 - [삭제 이력 보존 기준](docs/policies/storage.md)을 확정했다. 현재 백업 세대 동안 본문 없는 이력을 유지하고 이전 세대 요청 차단이 보장되거나 회원이 탈퇴하면 해당 이력을 정리한다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6)
 
 - [기록 PUT 충돌](docs/errors/README.md)을 BACKUP_VERSION_STALE(과거 버전)과 BACKUP_VERSION_CONFLICT(동일 버전의 다른 본문)로 구분했다. BACKUP_002는 일반 충돌로 유지한다. [Back-End #6](https://github.com/KungLog/Back-End/issues/6)
